@@ -1,0 +1,42 @@
+{
+ "banh_cuon": [
+  "Bánh cuốn",
+  25000
+ ],
+ "banh_mi": [
+  "Bánh mì",
+  20000
+ ],
+ "banh_xeo": [
+  "Bánh xèo",
+  30000
+ ],
+ "bun_bo_hue": [
+  "Bún bò Huế",
+  40000
+ ],
+ "bun_dau_mam_tom": [
+  "Bún đậu mắm tôm",
+  40000
+ ],
+ "bun_rieu": [
+  "Bún riêu",
+  35000
+ ],
+ "com_tam": [
+  "Cơm tấm",
+  35000
+ ],
+ "goi_cuon": [
+  "Gỏi cuốn",
+  25000
+ ],
+ "hu_tieu": [
+  "Hủ tiếu",
+  35000
+ ],
+ "pho": [
+  "Phở",
+  35000
+ ]
+}
